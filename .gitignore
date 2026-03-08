@@ -1,0 +1,27 @@
+# Build outputs
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / ReSharper
+.idea/
+_ReSharper*/
+*.DotSettings.user
+
+# Logs and diagnostics
+*.log
+*.tmp
+*.cache
+
+# Test results
+TestResults/
+
+# NuGet local artifacts
+*.nupkg
+*.snupkg
